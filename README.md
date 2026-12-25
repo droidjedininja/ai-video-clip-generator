@@ -1,5 +1,7 @@
 # Local Video Clip Generator (MVP)
 
+<img src="assets/ai-video-clip-generator-logo.png" alt="Local Video Clip Generator logo" width="144">
+
 Turn speech in a video into up to three vertical clips. Transcription runs on your
 CPU with [faster-whisper](https://github.com/SYSTRAN/faster-whisper); highlight
 selection uses deterministic rules, and FFmpeg creates the clips.
