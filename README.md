@@ -216,4 +216,4 @@ and deployment-specific worker supervision. A local persistent queue, backend re
 limits and automatic retention are provided; also configure appropriate limits at a public ingress/reverse proxy.
 Local inference avoids API charges but still consumes electricity, CPU and storage.
 
-Copyright © 2026 Freddie. All rights reserved.
+Copyright © 2026 digitaldefensehq. All rights reserved.
